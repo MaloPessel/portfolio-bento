@@ -8,24 +8,24 @@ export type Step = {
 
 export const education: Step[] = [
   {
-    role: "Bachelor — 3e année, parcours IA & Big Data",
-    when: "Sept. 2026 – 2027 · ETNA, Ivry-sur-Seine",
+    role: "Bachelor Intelligence Artificielle",
+    when: "3e année · oct. 2026 – 2027 · ETNA, Ivry-sur-Seine",
     description:
-      "Admission en 3e année pour intégrer le parcours IA & Big Data, en alternance chez Polynom.",
+      "Bac+3, en alternance chez Polynom. Programmation système en C, réseaux, sécurité web, PHP, conteneurs, bases de données, mise en production DevOps, avec 20 % de spécialisation IA.",
     status: "En cours",
   },
   {
-    role: "Master of Science — IA & Big Data",
+    role: "MSc Intelligence Artificielle & Big Data",
     when: "2027 – 2029 · ETNA, Ivry-sur-Seine",
     description:
-      "Poursuite prévue : data engineering, Big Data, machine learning, pipelines de données, architectures distribuées.",
+      "Bac+5, en alternance sur 24 mois : deep learning, pipelines de données, MLOps, gouvernance des données, infrastructure automatisée, Kubernetes et cloud.",
     status: "À venir",
   },
   {
-    role: "Licence Informatique",
+    role: "Licence Informatique — L1 et L2 validées",
     when: "2021 – 2026 · Université Paris-Saclay, Orsay",
     description:
-      "Algorithmique, bases de données, fondements de la data science et du ML, sécurité informatique.",
+      "Algorithmique, structures de données, programmation objet et fonctionnelle, bases de données, fondements de la data science et du ML, sécurité informatique.",
   },
 ]
 
@@ -35,7 +35,7 @@ export const experience: Step[] = [
     status: "En cours",
     when: "Depuis sept. 2026 · Polynom, Rueil-Malmaison",
     description:
-      "Alternance dans la continuité de mon stage, en parallèle de mon cursus à l’ETNA : pipelines de données, qualité des données, BigQuery, Python, Talend.",
+      "Dans la continuité de mon stage, un poste polyvalent : pipelines de données (Python, BigQuery, Talend), analyse et qualité des données, et développement web front-end et back-end.",
   },
   {
     role: "Stagiaire Data Scientist / Data Engineer",
