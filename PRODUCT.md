@@ -12,7 +12,7 @@ Contacts professionnels qui découvrent Malo via LinkedIn, GitHub ou son CV : co
 
 ## Product Purpose
 
-Portfolio-CV une page de Malo Pessel, étudiant en Master IA & Big Data (ETNA) et alternant Data chez Polynom (sept. 2026 – sept. 2028, dans la continuité de son stage). Le site est sa vitrine professionnelle : crédibilité, réseau, et opportunités pour la suite (embauche post-alternance). Succès = une prise de contact ou un téléchargement de CV.
+Portfolio-CV en une page qui défile, de Malo Pessel, étudiant en Master IA & Big Data (ETNA) et alternant Data chez Polynom (sept. 2026 – sept. 2028, dans la continuité de son stage). Le site est sa vitrine professionnelle : crédibilité, réseau, et opportunités pour la suite (embauche post-alternance). Succès = une prise de contact ou un téléchargement de CV.
 
 ## Positioning
 
@@ -24,11 +24,11 @@ Découverte via LinkedIn, GitHub ou un CV partagé ; lecture au bureau, sur écr
 
 ## Capabilities and Constraints
 
-SPA statique (Vite → `dist/`, déployée sur Netlify, aucun backend/API/CMS). Le contenu factuel (parcours, projets, compétences, langues) vit en dur dans le code — prose dans les composants de section, listes structurées dans `src/lib/*-data.ts` — toute mise à jour de contenu est un déploiement, pas une saisie éditoriale séparée. Deux thèmes (clair par défaut, sombre selon la préférence système ou le bouton du footer). Site entièrement en français, pas d'i18n. Pas de canal de contact intégré (formulaire) : le contact se fait par mail/téléphone/LinkedIn directement.
+SPA statique (Vite → `dist/`, déployée sur Netlify, aucun backend/API/CMS). Le contenu factuel (parcours, projets, compétences, langues) vit en dur dans le code — prose dans les composants de section, listes structurées dans `src/lib/*-data.ts` — toute mise à jour de contenu est un déploiement, pas une saisie éditoriale séparée. Deux thèmes (suivent la préférence système, bascule par le bouton de l'en-tête). Site entièrement en français, pas d'i18n. Pas de canal de contact intégré (formulaire) : le contact se fait par mail/téléphone/LinkedIn directement.
 
 ## Brand Commitments
 
-Personnalité : précis, énergique, fiable. Objet physique de référence : un dossier d'ingénieur bien imprimé sur papier blanc, avec un tampon ambre. Émotions visées : confiance ("ce candidat est sérieux et soigné") et sympathie ("et il a du goût").
+Personnalité : précis, énergique, fiable. Référence : un magazine bien composé — très grande typo, filets fins, beaucoup de blanc (ou de noir en thème sombre), un seul accent vermillon. Animations discrètes au scroll, jamais gratuites. Émotions visées : confiance ("ce candidat est sérieux et soigné") et sympathie ("et il a du goût").
 
 Anti-références :
 - Le template CV glassmorphism : cartes translucides, backdrop-blur, dégradé pastel bleu-violet en fond (c'était l'ancienne version — on s'en éloigne définitivement).
@@ -52,7 +52,7 @@ Rien à fabriquer au-delà de cette liste : pas de témoignages, pas de logos cl
 
 1. **L'essentiel en 30 secondes** — nom, recherche d'alternance, dates et CTA lisibles dès le premier écran ; la hiérarchie sert le recruteur pressé.
 2. **La preuve avant le style** — projets, stage, compétences concrètes portent le message ; le design les met en scène, il ne les remplace pas.
-3. **Rapide et honnête** — SPA Vite légère (React + Tailwind + shadcn/ui), pas de fausse fonctionnalité (pas de formulaire factice) ; ce qui est cliquable fonctionne.
+3. **Rapide et honnête** — SPA Vite légère (React + Tailwind), pas de fausse fonctionnalité (pas de formulaire factice) ; ce qui est cliquable fonctionne.
 4. **Accessible par défaut** — contrastes AA vérifiés, HTML sémantique, reduced-motion respecté.
 
 ## Accessibility & Inclusion

@@ -1,6 +1,5 @@
 import { Moon, Sun } from "lucide-react"
 
-import { Button } from "@/components/ui/button"
 import { useTheme } from "@/lib/theme"
 
 /** Bascule clair/sombre — l'icône montre le thème vers lequel on passe. */
@@ -9,15 +8,18 @@ export function ThemeToggle() {
   const isDark = theme === "dark"
 
   return (
-    <Button
-      variant="ghost"
-      size="icon-lg"
+    <button
+      type="button"
       onClick={toggleTheme}
       aria-label={isDark ? "Passer en thème clair" : "Passer en thème sombre"}
       title={isDark ? "Thème clair" : "Thème sombre"}
-      className="rounded-full text-muted-foreground focus-visible:ring-ring pointer-coarse:size-11"
+      className="flex size-11 cursor-pointer items-center justify-center rounded-full border-[1.5px] border-fg text-fg transition-colors hover:bg-fg hover:text-bg"
     >
-      {isDark ? <Sun /> : <Moon />}
-    </Button>
+      {isDark ? (
+        <Sun className="size-5" aria-hidden="true" />
+      ) : (
+        <Moon className="size-5" aria-hidden="true" />
+      )}
+    </button>
   )
 }
