@@ -1,6 +1,6 @@
 # Portfolio — Malo Pessel
 
-Portfolio-CV une page en grille bento. React + TypeScript + Vite + Tailwind CSS + [shadcn/ui](https://ui.shadcn.com).
+Portfolio-CV en une page éditoriale qui défile, thème clair et sombre, animations au scroll. React + TypeScript + Vite + Tailwind CSS v4.
 
 Le cadrage produit est dans [PRODUCT.md](PRODUCT.md), le système visuel dans [DESIGN.md](DESIGN.md).
 
@@ -16,12 +16,12 @@ npm run lint       # ESLint
 
 ## Structure
 
-- `src/App.tsx` — composition de la grille bento (les aires `a-*` sont définies dans `src/index.css`)
-- `src/components/sections/` — une section par tuile (hero, à propos, compétences, projets, parcours, langues, intérêts, contact)
-- `src/components/tile.tsx` — carte bento standard (titre + carré ambre, lift au survol)
-- `src/components/ui/` — composants shadcn/ui (gérés via `npx shadcn@latest add …`)
-- `src/lib/journey-data.ts` — contenu formation / expérience
-- `public/` — `photo.png`, `cv.pdf`, `favicon.ico`
+- `src/App.tsx` — ordre des sections et révélation au scroll (`useReveal`)
+- `src/components/` — une section par fichier : `site-header`, `hero`, `marquee`, `projects`, `journey`, `skills`, `contact`, plus `theme-toggle` et `icons`
+- `src/lib/*-data.ts` — contenu structuré (projets, parcours, compétences, liens de contact)
+- `src/lib/theme.ts` — thème clair/sombre ; `src/lib/reveal.ts` — animations au scroll
+- `src/index.css` — couleurs, polices et animations
+- `public/` — `photo.webp`/`photo.png`, `cv.pdf`, favicons
 
 ## Déploiement
 
@@ -29,4 +29,4 @@ Hébergé sur Netlify. `netlify.toml` définit le build (`npm run build` → `di
 
 ## Contenu à maintenir
 
-Le texte de prose (hero, à propos) vit directement dans les composants de `src/components/sections/`. Les données structurées (compétences, projets, parcours, langues, centres d'intérêt, liens de contact) sont centralisées dans `src/lib/*-data.ts` (ex. `journey-data.ts`, `projects-data.ts`). Penser à mettre à jour le poids du PDF affiché dans `hero.tsx` si le CV change.
+Le texte de l'accueil et du contact vit dans `src/components/hero.tsx` et `contact.tsx`. Les projets, le parcours, les compétences et les liens de contact sont dans `src/lib/*-data.ts`. Penser à mettre à jour le poids du PDF indiqué dans `site-header.tsx` si le CV change.

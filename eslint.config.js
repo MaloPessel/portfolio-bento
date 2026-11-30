@@ -19,11 +19,4 @@ export default defineConfig([
       globals: globals.browser,
     },
   },
-  {
-    // Les fichiers shadcn exportent leurs variants cva à côté du composant.
-    files: ['src/components/ui/**/*.tsx'],
-    rules: {
-      'react-refresh/only-export-components': 'off',
-    },
-  },
 ])
