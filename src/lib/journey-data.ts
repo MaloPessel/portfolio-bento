@@ -38,6 +38,12 @@ export const experience: Step[] = [
       "Dans la continuité de mon stage, un poste polyvalent : pipelines de données (Python, BigQuery, Talend), analyse et qualité des données, et développement web front-end et back-end.",
   },
   {
+    role: "CDD Data Scientist / Data Engineer",
+    when: "Juil. 2026 · Polynom, Rueil-Malmaison",
+    description:
+      "Contrat d’un mois à la suite du stage, avant le début de l’alternance.",
+  },
+  {
     role: "Stagiaire Data Scientist / Data Engineer",
     when: "Janv. 2026 – juin 2026 · Polynom, Rueil-Malmaison",
     description:
