@@ -13,8 +13,13 @@ function Column({ title, steps }: { title: string; steps: Step[] }) {
             data-reveal
             className="border-t border-line py-5"
           >
-            <p className="text-[21px] font-semibold tracking-tight">
+            <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[21px] font-semibold tracking-tight">
               {step.role}
+              {step.status && (
+                <span className="rounded-full border border-accent px-2.5 py-0.5 font-mono text-[11px] font-medium tracking-normal text-accent uppercase">
+                  {step.status}
+                </span>
+              )}
             </p>
             <p className="mt-1.5 font-mono text-[13px] text-muted">
               {step.when}
@@ -31,11 +36,15 @@ function Column({ title, steps }: { title: string; steps: Step[] }) {
 
 export function Journey() {
   return (
-    <section id="parcours" aria-labelledby="parcours-titre" className="py-20">
-      <div data-reveal="line" className="mb-14 h-px bg-fg" />
+    <section
+      id="parcours"
+      aria-labelledby="parcours-titre"
+      className="py-14 sm:py-20"
+    >
+      <div data-reveal="line" className="mb-10 h-px bg-fg sm:mb-14" />
       <h2
         id="parcours-titre"
-        className="mb-10 text-6xl font-extrabold tracking-[-0.04em]"
+        className="mb-8 text-5xl font-extrabold tracking-[-0.04em] sm:text-6xl"
       >
         Parcours
       </h2>

@@ -29,4 +29,4 @@ Hébergé sur Netlify. `netlify.toml` définit le build (`npm run build` → `di
 
 ## Contenu à maintenir
 
-Le texte de l'accueil et du contact vit dans `src/components/hero.tsx` et `contact.tsx`. Les projets, le parcours, les compétences et les liens de contact sont dans `src/lib/*-data.ts`. Penser à mettre à jour le poids du PDF indiqué dans `site-header.tsx` si le CV change.
+Le texte de l'accueil et du contact vit dans `src/components/hero.tsx` et `contact.tsx`. Les projets, le parcours, les compétences et les liens de contact sont dans `src/lib/*-data.ts`. Le CV téléchargeable est `public/cv.pdf`.

@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react"
 import { Download } from "lucide-react"
 
 import { ThemeToggle } from "@/components/theme-toggle"
@@ -9,40 +10,74 @@ const links = [
   { href: "#contact", label: "Contact" },
 ]
 
+/**
+ * En-tête collant : discret en haut de page, il prend un fond et un filet
+ * dès qu'on a défilé, pour que la navigation reste à portée sur une page
+ * longue.
+ */
 export function SiteHeader() {
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [])
+
   return (
-    <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4 py-7">
+    <>
       <a
-        href="#top"
-        className="text-lg font-extrabold tracking-tight hover:text-accent"
+        href="#contenu"
+        className="sr-only z-50 rounded-full bg-fg px-5 py-3 font-semibold text-bg focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
       >
-        Malo Pessel
+        Aller au contenu
       </a>
-      <nav
-        aria-label="Navigation principale"
-        className="order-last flex w-full flex-wrap gap-x-7 gap-y-2 text-[15px] font-medium sm:order-none sm:w-auto"
+      <header
+        className={
+          "sticky top-0 z-40 -mx-5 bg-bg px-5 transition-[box-shadow] duration-300 sm:-mx-10 sm:px-10 " +
+          (scrolled ? "shadow-[0_1px_0_var(--line)]" : "")
+        }
       >
-        {links.map((link) => (
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4 sm:py-5">
           <a
-            key={link.href}
-            href={link.href}
-            className="py-1 transition-colors hover:text-accent"
+            href="#top"
+            className="flex min-h-11 items-center text-lg font-extrabold tracking-tight hover:text-accent"
           >
-            {link.label}
+            Malo Pessel
           </a>
-        ))}
-      </nav>
-      <div className="flex items-center gap-2.5">
-        <ThemeToggle />
-        <a
-          href="/cv.pdf"
-          download="CV_Malo_Pessel.pdf"
-          className="flex h-11 items-center gap-2 rounded-full border-[1.5px] border-fg px-5 text-[15px] font-semibold transition-colors hover:bg-fg hover:text-bg"
-        >
-          <Download className="size-4" aria-hidden="true" />
-          CV<span className="sr-only"> de Malo Pessel (PDF, 198 Ko)</span>
-        </a>
-      </div>
-    </header>
+          <nav
+            aria-label="Navigation principale"
+            className={
+              "order-last -ml-3 w-full flex-wrap text-[15px] font-medium sm:order-none sm:ml-0 sm:flex sm:w-auto sm:gap-x-2 " +
+              (scrolled ? "hidden" : "flex")
+            }
+          >
+            {links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="flex min-h-11 items-center px-3 transition-colors hover:text-accent"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+          <div className="flex items-center gap-2.5">
+            <ThemeToggle />
+            <a
+              href="/cv.pdf"
+              download="CV_Malo_Pessel.pdf"
+              className="flex h-11 items-center gap-2 rounded-full border-[1.5px] border-fg px-5 text-[15px] font-semibold transition-colors hover:bg-fg hover:text-bg"
+            >
+              <Download className="size-4" aria-hidden="true" />
+              <span className="sm:hidden">CV</span>
+              <span className="hidden sm:inline">Télécharger le CV</span>
+              <span className="sr-only"> (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </header>
+    </>
   )
 }

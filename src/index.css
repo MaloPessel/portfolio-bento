@@ -46,6 +46,10 @@
   ::selection {
     @apply bg-accent text-bg;
   }
+  section[id],
+  main {
+    scroll-margin-top: 6rem;
+  }
   :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;

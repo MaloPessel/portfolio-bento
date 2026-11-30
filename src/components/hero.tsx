@@ -16,8 +16,9 @@ const title = [
 const highlighted = 4
 
 const facts = [
-  { label: "Formation", value: "Master IA & Big Data · ETNA" },
-  { label: "Poste", value: "Data Engineer / Scientist" },
+  { label: "Formation", value: "Bachelor 3e année · ETNA" },
+  { label: "Ensuite", value: "Master IA & Big Data · 2027" },
+  { label: "Poste", value: "Alternant Data · Polynom" },
   { label: "Langues", value: "FR natif · EN B2 · ES scolaire" },
 ]
 
@@ -25,7 +26,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="grid grid-cols-1 gap-x-6 gap-y-10 pt-16 pb-20 md:grid-cols-12 md:pt-24"
+      className="grid grid-cols-1 gap-x-6 gap-y-10 pt-10 pb-16 md:grid-cols-12 md:pt-16 md:pb-20"
     >
       <div className="md:col-span-8">
         <p
@@ -38,7 +39,7 @@ export function Hero() {
           />
           Alternant Data chez Polynom · depuis sept. 2026
         </p>
-        <h1 className="text-[clamp(3.2rem,8.6vw,8.4rem)] leading-[0.93] font-extrabold tracking-[-0.045em] text-balance">
+        <h1 className="text-[clamp(2.9rem,7vw,6.6rem)] leading-[0.93] font-extrabold tracking-[-0.045em] text-balance">
           {title.map((word, i) => (
             <span key={i}>
               <span
@@ -51,13 +52,30 @@ export function Hero() {
           ))}
         </h1>
         <p
-          className="fade mt-8 max-w-[34rem] text-xl leading-relaxed text-body"
+          className="fade mt-7 max-w-[34rem] text-lg leading-relaxed text-body sm:text-xl"
           style={{ "--i": 13 } as CSSProperties}
         >
-          Étudiant en Master IA &amp; Big Data à l’ETNA, en alternance chez
-          Polynom jusqu’en 2028. Au travail&nbsp;: Python, SQL, BigQuery,
+          En 3e année de Bachelor à l’ETNA, parcours IA &amp; Big Data, et
+          alternant Data chez Polynom. Au travail&nbsp;: Python, SQL, BigQuery,
           Talend. Le soir&nbsp;: des applis et des jeux web.
         </p>
+        <div
+          className="fade mt-8 flex flex-wrap gap-3"
+          style={{ "--i": 14 } as CSSProperties}
+        >
+          <a
+            href="#projets"
+            className="flex h-12 items-center rounded-full bg-fg px-6 text-[15px] font-semibold text-bg transition-colors hover:bg-accent"
+          >
+            Voir les projets
+          </a>
+          <a
+            href="#contact"
+            className="flex h-12 items-center rounded-full border-[1.5px] border-fg px-6 text-[15px] font-semibold transition-colors hover:bg-fg hover:text-bg"
+          >
+            Me contacter
+          </a>
+        </div>
       </div>
 
       <div className="flex flex-col justify-end gap-6 md:col-span-4">

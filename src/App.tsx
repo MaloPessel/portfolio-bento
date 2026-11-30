@@ -14,7 +14,7 @@ export function App() {
     <div className="mx-auto max-w-[1200px] px-5 sm:px-10">
       <SiteHeader />
       <div className="h-px bg-fg" />
-      <main>
+      <main id="contenu">
         <Hero />
         <Marquee />
         <Projects />
