@@ -31,7 +31,7 @@ export const education: Step[] = [
 
 export const experience: Step[] = [
   {
-    role: "Alternant Data Engineer / Data Scientist",
+    role: "Apprenti DevOps – data engineering & développement web",
     status: "En cours",
     when: "Depuis sept. 2026 · Polynom, Rueil-Malmaison",
     description:

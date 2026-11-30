@@ -18,7 +18,7 @@ const highlighted = 4
 const facts = [
   { label: "Formation", value: "Bachelor IA (Bac+3) · ETNA" },
   { label: "Ensuite", value: "MSc IA & Big Data · 2027" },
-  { label: "Poste", value: "Alternant data & web · Polynom" },
+  { label: "Poste", value: "Apprenti DevOps · Polynom" },
   { label: "Langues", value: "FR natif · EN B2 · ES scolaire" },
 ]
 
