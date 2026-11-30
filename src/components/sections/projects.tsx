@@ -24,16 +24,18 @@ export function Projects() {
             <p className="font-mono text-xs text-accent-foreground">
               {project.stack}
             </p>
-            <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-1.5">
-              <IconLink
-                href={project.href}
-                icon={GithubIcon}
-                external
-                className="font-bold hover:text-accent-foreground"
-              >
-                Code source
-                <ArrowUpRight className={arrowClass} aria-hidden="true" />
-              </IconLink>
+            <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-1.5">
+              {project.href && (
+                <IconLink
+                  href={project.href}
+                  icon={GithubIcon}
+                  external
+                  className="font-bold hover:text-accent-foreground"
+                >
+                  Code source
+                  <ArrowUpRight className={arrowClass} aria-hidden="true" />
+                </IconLink>
+              )}
               {project.liveHref && (
                 <IconLink
                   href={project.liveHref}
@@ -44,6 +46,11 @@ export function Projects() {
                   Voir en ligne
                   <ArrowUpRight className={arrowClass} aria-hidden="true" />
                 </IconLink>
+              )}
+              {project.note && (
+                <span className="text-xs text-muted-foreground">
+                  {project.note}
+                </span>
               )}
             </div>
           </article>

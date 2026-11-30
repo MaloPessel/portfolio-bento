@@ -2,9 +2,12 @@ export type Project = {
   name: string
   description: string
   stack: string
-  href: string
+  /** Dépôt GitHub public. Absent pour un dépôt privé (projet perso privé ou projet d'école). */
+  href?: string
   /** URL du site déployé, quand il y en a un : affiché à côté du code source. */
   liveHref?: string
+  /** Mention affichée quand le code n'est pas public (ex. projet ETNA). */
+  note?: string
 }
 
 export const projects: Project[] = [
@@ -17,6 +20,14 @@ export const projects: Project[] = [
     liveHref: "https://diagonale-du-vide.netlify.app",
   },
   {
+    name: "Le jeu du Killer",
+    description:
+      "Jeu de soirée multijoueur sur téléphone : salons rejoints par code, attribution des cibles et des missions, éliminations à confirmer, règles de sécurité testées.",
+    stack: "JavaScript · Firebase Realtime DB · App Check · Playwright",
+    liveHref: "https://killer-game-sap.netlify.app",
+    note: "Dépôt privé",
+  },
+  {
     name: "50/50",
     description:
       "Jeu de vote multijoueur en temps réel : salles partagées, joueurs synchronisés en direct, gestion des déconnexions et effets sonores.",
@@ -25,12 +36,35 @@ export const projects: Project[] = [
     liveHref: "https://50-50-game.netlify.app",
   },
   {
+    name: "Le Silence",
+    description:
+      "Jeu web narratif de survie : le joueur garde un groupe réfugié dans une mine fermée depuis 1958. Scénario, plan et décisions de conception documentés.",
+    stack: "TypeScript · Phaser · Preact · Vitest · GitHub Actions",
+    liveHref: "https://le-silence.netlify.app",
+    note: "Dépôt privé · en cours",
+  },
+  {
+    name: "Compose ton vote",
+    description:
+      "Application de vote en microservices : cinq conteneurs sur trois réseaux isolés, votes en file Redis, worker Java vers PostgreSQL, résultats en direct.",
+    stack:
+      "Docker Compose · Flask · Redis · Java · PostgreSQL · Node · Socket.io",
+    note: "Projet ETNA · dépôt école",
+  },
+  {
     name: "Yogatoroute",
     description:
       "Web app de pauses guidées sur l'aire d'autoroute : respiration, étirements, minuteur, audio, interface bilingue.",
     stack: "JavaScript · HTML · CSS · i18n",
     href: "https://github.com/MaloPessel/yogatoroute",
     liveHref: "https://yogatoroute.netlify.app",
+  },
+  {
+    name: "Trois frameworks front",
+    description:
+      "Un gestionnaire de tâches en Vue 3, un blog en React et un mini-CRM en Angular : composants, routing, formulaires validés et persistance locale.",
+    stack: "Vue 3 · React · Angular · TypeScript · Vitest",
+    note: "Projets ETNA · dépôts école",
   },
   {
     name: "Deep Ocean",
