@@ -7,13 +7,13 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-titre"
-      className="pt-24 pb-14"
+      className="pt-16 pb-12 sm:pt-24 sm:pb-14"
     >
-      <div data-reveal="line" className="mb-16 h-px bg-fg" />
+      <div data-reveal="line" className="mb-12 h-px bg-fg sm:mb-16" />
       <h2
         id="contact-titre"
         data-reveal="grow"
-        className="text-[clamp(3.5rem,11vw,10rem)] leading-[0.9] font-extrabold tracking-[-0.05em]"
+        className="text-[clamp(3.2rem,11vw,10rem)] leading-[0.9] font-extrabold tracking-[-0.05em]"
       >
         Discutons <span className="text-accent">data.</span>
       </h2>

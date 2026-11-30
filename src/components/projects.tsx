@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react"
 import { projects } from "@/lib/projects-data"
 
 const linkClass =
-  "group inline-flex items-center gap-1 border-b-[1.5px] border-fg py-1 font-semibold transition-colors hover:border-accent hover:text-accent"
+  "group inline-flex min-h-11 items-center gap-1 font-semibold underline decoration-[1.5px] underline-offset-[6px] transition-colors hover:text-accent hover:decoration-accent"
 const arrowClass =
   "size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
 
@@ -12,12 +12,12 @@ export function Projects() {
     <section
       id="projets"
       aria-labelledby="projets-titre"
-      className="flex flex-col gap-10 py-24 lg:flex-row lg:items-start"
+      className="flex flex-col gap-8 py-16 sm:py-24 lg:flex-row lg:items-start lg:gap-10"
     >
-      <div className="lg:sticky lg:top-8 lg:w-72 lg:shrink-0">
+      <div className="lg:sticky lg:top-28 lg:w-72 lg:shrink-0">
         <h2
           id="projets-titre"
-          className="text-6xl font-extrabold tracking-[-0.04em]"
+          className="text-5xl font-extrabold tracking-[-0.04em] sm:text-6xl"
         >
           Projets
         </h2>
@@ -45,7 +45,7 @@ export function Projects() {
                   {project.stack}
                 </p>
               </div>
-              <div className="col-start-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-[15px] sm:col-start-3 sm:flex-col sm:items-end sm:pt-2">
+              <div className="col-start-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-[15px] sm:col-start-3 sm:flex-col sm:items-end sm:gap-y-0 sm:pt-0">
                 {project.liveHref && (
                   <a
                     href={project.liveHref}

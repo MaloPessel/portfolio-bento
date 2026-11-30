@@ -5,12 +5,12 @@ export function Skills() {
     <section
       id="competences"
       aria-labelledby="competences-titre"
-      className="py-20"
+      className="py-14 sm:py-20"
     >
-      <div data-reveal="line" className="mb-14 h-px bg-fg" />
+      <div data-reveal="line" className="mb-10 h-px bg-fg sm:mb-14" />
       <h2
         id="competences-titre"
-        className="mb-10 text-6xl font-extrabold tracking-[-0.04em]"
+        className="mb-8 text-5xl font-extrabold tracking-[-0.04em] sm:text-6xl"
       >
         Compétences
       </h2>

@@ -12,7 +12,7 @@ Contacts professionnels qui découvrent Malo via LinkedIn, GitHub ou son CV : co
 
 ## Product Purpose
 
-Portfolio-CV en une page qui défile, de Malo Pessel, étudiant en Master IA & Big Data (ETNA) et alternant Data chez Polynom (sept. 2026 – sept. 2028, dans la continuité de son stage). Le site est sa vitrine professionnelle : crédibilité, réseau, et opportunités pour la suite (embauche post-alternance). Succès = une prise de contact ou un téléchargement de CV.
+Portfolio-CV en une page qui défile, de Malo Pessel, étudiant en 3e année de Bachelor à l’ETNA (parcours IA & Big Data, Master prévu en 2027) et alternant Data chez Polynom (sept. 2026 – sept. 2028, dans la continuité de son stage). Le site est sa vitrine professionnelle : crédibilité, réseau, et opportunités pour la suite (embauche post-alternance). Succès = une prise de contact ou un téléchargement de CV.
 
 ## Positioning
 
@@ -42,7 +42,7 @@ Anti-références :
 - Projets réels au code public et vérifiable : Diagonale du vide (React/TypeScript, en ligne), 50/50 (multijoueur temps réel Firebase), Yogatoroute (web app, en ligne), Deep Ocean (Java concurrent) — tous liés à des dépôts GitHub publics sous github.com/MaloPessel.
 - Le jeu du Killer (Firebase temps réel, en ligne, dépôt public). Projet en ligne au dépôt privé : Le Silence (jeu Phaser, en ligne). Projets ETNA (dépôts école) : Compose ton vote (microservices Docker), applications Vue 3 / React / Angular.
 - Expérience professionnelle réelle : stage Data Scientist/Engineer chez Polynom (janv.–juin 2026), suivi d'une alternance de 2 ans (sept. 2026 – sept. 2028) dans la continuité directe, plus un emploi antérieur (vendeur, Carrefour).
-- Formation réelle : Licence Informatique (Université Paris-Saclay), Master IA & Big Data (ETNA).
+- Formation réelle : Licence Informatique (Université Paris-Saclay), Bachelor 3e année puis Master IA & Big Data (ETNA).
 - Langues confirmées : français natif, anglais B2, espagnol scolaire.
 - Coordonnées réelles : téléphone, mail, LinkedIn, GitHub (voir `src/lib/contact-links.ts`).
 
