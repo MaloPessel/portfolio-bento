@@ -16,9 +16,9 @@ const title = [
 const highlighted = 4
 
 const facts = [
-  { label: "Formation", value: "Bachelor 3e année · ETNA" },
-  { label: "Ensuite", value: "Master IA & Big Data · 2027" },
-  { label: "Poste", value: "Alternant Data · Polynom" },
+  { label: "Formation", value: "Bachelor IA (Bac+3) · ETNA" },
+  { label: "Ensuite", value: "MSc IA & Big Data · 2027" },
+  { label: "Poste", value: "Alternant data & web · Polynom" },
   { label: "Langues", value: "FR natif · EN B2 · ES scolaire" },
 ]
 
@@ -37,7 +37,7 @@ export function Hero() {
             aria-hidden="true"
             className="size-2 rounded-full bg-emerald-500"
           />
-          Alternant Data chez Polynom · depuis sept. 2026
+          Alternant chez Polynom · depuis sept. 2026
         </p>
         <h1 className="text-[clamp(2.9rem,7vw,6.6rem)] leading-[0.93] font-extrabold tracking-[-0.045em] text-balance">
           {title.map((word, i) => (
@@ -55,9 +55,10 @@ export function Hero() {
           className="fade mt-7 max-w-[34rem] text-lg leading-relaxed text-body sm:text-xl"
           style={{ "--i": 13 } as CSSProperties}
         >
-          En 3e année de Bachelor à l’ETNA, parcours IA &amp; Big Data, et
-          alternant Data chez Polynom. Au travail&nbsp;: Python, SQL, BigQuery,
-          Talend. Le soir&nbsp;: des applis et des jeux web.
+          En 3e année de Bachelor Intelligence Artificielle à l’ETNA, en
+          alternance chez Polynom&nbsp;: pipelines et analyse de données
+          (Python, SQL, BigQuery, Talend), et aussi du développement web, front
+          et back. Le soir&nbsp;: des jeux web.
         </p>
         <div
           className="fade mt-8 flex flex-wrap gap-3"
