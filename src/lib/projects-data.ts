@@ -24,8 +24,8 @@ export const projects: Project[] = [
     description:
       "Jeu de soirée multijoueur sur téléphone : salons rejoints par code, attribution des cibles et des missions, éliminations à confirmer, règles de sécurité testées.",
     stack: "JavaScript · Firebase Realtime DB · App Check · Playwright",
+    href: "https://github.com/MaloPessel/killer-game",
     liveHref: "https://killer-game-sap.netlify.app",
-    note: "Dépôt privé",
   },
   {
     name: "50/50",
