@@ -24,7 +24,7 @@ Découverte via LinkedIn, GitHub ou un CV partagé ; lecture au bureau, sur écr
 
 ## Capabilities and Constraints
 
-SPA statique (Vite → `dist/`, déployée sur Netlify, aucun backend/API/CMS). Le contenu factuel (parcours, projets, compétences, langues) vit en dur dans le code — prose dans les composants de section, listes structurées dans `src/lib/*-data.ts` — toute mise à jour de contenu est un déploiement, pas une saisie éditoriale séparée. Deux thèmes (suivent la préférence système, bascule par le bouton de l'en-tête). Site entièrement en français, pas d'i18n. Pas de canal de contact intégré (formulaire) : le contact se fait par mail/téléphone/LinkedIn directement.
+SPA statique (Vite → `dist/`, déployée sur Netlify, aucun backend/API/CMS). Le contenu factuel (parcours, projets, compétences, langues) vit en dur dans le code — prose dans les composants de section, listes structurées dans `src/lib/*-data.ts` — toute mise à jour de contenu est un déploiement, pas une saisie éditoriale séparée. Deux thèmes (suivent la préférence système, bascule par le bouton de l'en-tête). Site entièrement en français, pas d'i18n. Pas de canal de contact intégré (formulaire) : le contact se fait par mail/LinkedIn directement.
 
 ## Brand Commitments
 
@@ -44,7 +44,7 @@ Anti-références :
 - Expérience professionnelle réelle : stage Data Scientist/Engineer chez Polynom (janv.–juin 2026), suivi d'une alternance de 2 ans (sept. 2026 – sept. 2028) dans la continuité directe, plus un emploi antérieur (vendeur, Carrefour).
 - Formation réelle : Licence Informatique à Paris-Saclay (L1 et L2 validées), Bachelor Intelligence Artificielle 3e année à l’ETNA, puis MSc IA & Big Data (ETNA).
 - Langues confirmées : français natif, anglais B2, espagnol scolaire.
-- Coordonnées réelles : téléphone, mail, LinkedIn, GitHub (voir `src/lib/contact-links.ts`).
+- Coordonnées réelles : mail, LinkedIn, GitHub (voir `src/lib/contact-links.ts`).
 
 Rien à fabriquer au-delà de cette liste : pas de témoignages, pas de logos clients, pas de métriques d'usage — le travail futur ne doit pas en inventer.
 
