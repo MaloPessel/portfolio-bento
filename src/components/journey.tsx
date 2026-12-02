@@ -39,9 +39,9 @@ export function Journey() {
     <section
       id="parcours"
       aria-labelledby="parcours-titre"
-      className="py-14 sm:py-20"
+      className="py-10 sm:py-14"
     >
-      <div data-reveal="line" className="mb-10 h-px bg-fg sm:mb-14" />
+      <div data-reveal="line" className="mb-8 h-px bg-fg sm:mb-10" />
       <h2
         id="parcours-titre"
         className="mb-8 text-5xl font-extrabold tracking-[-0.04em] sm:text-6xl"

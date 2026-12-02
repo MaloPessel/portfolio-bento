@@ -17,7 +17,7 @@ npm run lint       # ESLint
 ## Structure
 
 - `src/App.tsx` — ordre des sections et révélation au scroll (`useReveal`)
-- `src/components/` — une section par fichier : `site-header`, `hero`, `marquee`, `projects`, `journey`, `skills`, `contact`, plus `theme-toggle` et `icons`
+- `src/components/` — une section par fichier : `site-header`, `hero`, `projects`, `journey`, `skills`, `contact`, plus `theme-toggle` et `icons`
 - `src/lib/*-data.ts` — contenu structuré (projets, parcours, compétences, liens de contact)
 - `src/lib/theme.ts` — thème clair/sombre ; `src/lib/reveal.ts` — animations au scroll
 - `src/index.css` — couleurs, polices et animations

@@ -39,25 +39,29 @@ export function SiteHeader() {
           (scrolled ? "shadow-[0_1px_0_var(--line)]" : "")
         }
       >
-        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4 sm:py-5">
+        <div
+          className={
+            "flex flex-wrap items-center justify-between gap-x-6 transition-[padding] duration-300 lg:py-5 " +
+            (scrolled ? "pt-2 pb-0.5" : "pt-4 pb-1")
+          }
+        >
           <a
             href="#top"
             className="flex min-h-11 items-center text-lg font-extrabold tracking-tight hover:text-accent"
           >
             Malo Pessel
           </a>
+          {/* Toujours visible, sur une seule ligne : sur mobile la page est
+              longue, la navigation doit rester à portée pendant le défilement. */}
           <nav
             aria-label="Navigation principale"
-            className={
-              "order-last -ml-3 w-full flex-wrap text-[15px] font-medium sm:order-none sm:ml-0 sm:flex sm:w-auto sm:gap-x-2 " +
-              (scrolled ? "hidden" : "flex")
-            }
+            className="order-last -mx-2.5 flex w-[calc(100%+1.25rem)] justify-between text-[15px] font-medium sm:justify-start sm:gap-x-4 lg:order-none lg:mx-0 lg:w-auto lg:justify-start lg:gap-x-2"
           >
             {links.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="flex min-h-11 items-center px-3 transition-colors hover:text-accent"
+                className="flex min-h-11 items-center px-2.5 whitespace-nowrap transition-colors hover:text-accent lg:px-3"
               >
                 {link.label}
               </a>
