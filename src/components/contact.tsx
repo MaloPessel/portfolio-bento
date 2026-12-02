@@ -7,18 +7,19 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-titre"
-      className="pt-16 pb-12 sm:pt-24 sm:pb-14"
+      className="pt-10 pb-12 sm:pt-14 sm:pb-14"
     >
-      <div data-reveal="line" className="mb-12 h-px bg-fg sm:mb-16" />
+      <div data-reveal="line" className="mb-10 h-px bg-fg sm:mb-12" />
       <h2
         id="contact-titre"
         data-reveal="grow"
         className="text-[clamp(3.2rem,11vw,10rem)] leading-[0.9] font-extrabold tracking-[-0.05em]"
       >
-        Discutons <span className="text-accent">data.</span>
+        Parlons <span className="text-accent">projet.</span>
       </h2>
       <p className="mt-6 max-w-[34rem] text-xl leading-relaxed text-body">
-        Une question data, un projet, une opportunité&nbsp;? Je réponds vite.
+        Un besoin data ou web, un poste après l’alternance&nbsp;? Je réponds
+        vite.
       </p>
       <div className="mt-10 flex flex-wrap gap-3">
         <a

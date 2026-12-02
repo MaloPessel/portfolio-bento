@@ -8,6 +8,8 @@ export type Project = {
   liveHref?: string
   /** Mention affichée quand le code n'est pas public (ex. projet ETNA). */
   note?: string
+  /** Capture d'écran (dans public/projects/, 1120×700). Présente = projet mis en avant, affiché en grand. */
+  image?: string
 }
 
 export const projects: Project[] = [
@@ -18,6 +20,7 @@ export const projects: Project[] = [
     stack: "React 19 · TypeScript · Tailwind v4 · shadcn/ui",
     href: "https://github.com/MaloPessel/diagonale-du-vide",
     liveHref: "https://diagonale-du-vide.netlify.app",
+    image: "/projects/diagonale-du-vide.webp",
   },
   {
     name: "Le jeu du Killer",
@@ -26,6 +29,16 @@ export const projects: Project[] = [
     stack: "JavaScript · Firebase Realtime DB · App Check · Playwright",
     href: "https://github.com/MaloPessel/killer-game",
     liveHref: "https://killer-game-sap.netlify.app",
+    image: "/projects/killer.webp",
+  },
+  {
+    name: "Le Silence",
+    description:
+      "Jeu web narratif de survie : le joueur garde un groupe réfugié dans une mine fermée depuis 1958. Scénario, plan et décisions de conception documentés.",
+    stack: "TypeScript · Phaser · Preact · Vitest · GitHub Actions",
+    liveHref: "https://le-silence.netlify.app",
+    note: "Dépôt privé · en cours",
+    image: "/projects/le-silence.webp",
   },
   {
     name: "50/50",
@@ -36,12 +49,12 @@ export const projects: Project[] = [
     liveHref: "https://50-50-game.netlify.app",
   },
   {
-    name: "Le Silence",
+    name: "Yogatoroute",
     description:
-      "Jeu web narratif de survie : le joueur garde un groupe réfugié dans une mine fermée depuis 1958. Scénario, plan et décisions de conception documentés.",
-    stack: "TypeScript · Phaser · Preact · Vitest · GitHub Actions",
-    liveHref: "https://le-silence.netlify.app",
-    note: "Dépôt privé · en cours",
+      "Web app de pauses guidées sur l'aire d'autoroute : respiration, étirements, minuteur, audio, interface bilingue.",
+    stack: "JavaScript · HTML · CSS · i18n",
+    href: "https://github.com/MaloPessel/yogatoroute",
+    liveHref: "https://yogatoroute.netlify.app",
   },
   {
     name: "Compose ton vote",
@@ -50,14 +63,6 @@ export const projects: Project[] = [
     stack:
       "Docker Compose · Flask · Redis · Java · PostgreSQL · Node · Socket.io",
     note: "Projet ETNA · dépôt école",
-  },
-  {
-    name: "Yogatoroute",
-    description:
-      "Web app de pauses guidées sur l'aire d'autoroute : respiration, étirements, minuteur, audio, interface bilingue.",
-    stack: "JavaScript · HTML · CSS · i18n",
-    href: "https://github.com/MaloPessel/yogatoroute",
-    liveHref: "https://yogatoroute.netlify.app",
   },
   {
     name: "Trois frameworks front",

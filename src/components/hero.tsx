@@ -8,17 +8,17 @@ const title = [
   "fiables,",
   "et",
   "des",
-  "jeux",
-  "pour",
-  "le",
-  "plaisir.",
+  "applis",
+  "web",
+  "qui",
+  "tournent.",
 ]
 const highlighted = 4
 
 const facts = [
+  { label: "Profil", value: "Data & développement web" },
   { label: "Formation", value: "Bachelor IA (Bac+3) · ETNA" },
   { label: "Ensuite", value: "MSc IA & Big Data · 2027" },
-  { label: "Poste", value: "Apprenti DevOps · Polynom" },
   { label: "Langues", value: "FR natif · EN B2 · ES scolaire" },
 ]
 
@@ -26,9 +26,9 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="grid grid-cols-1 gap-x-6 gap-y-10 pt-10 pb-16 md:grid-cols-12 md:pt-16 md:pb-20"
+      className="grid grid-cols-1 gap-x-6 gap-y-10 pt-10 pb-16 md:pt-16 md:pb-20 lg:grid-cols-12"
     >
-      <div className="md:col-span-8">
+      <div className="lg:col-span-8">
         <p
           className="fade mb-7 flex items-center gap-2 font-mono text-sm text-muted"
           style={{ "--i": 0 } as CSSProperties}
@@ -55,10 +55,10 @@ export function Hero() {
           className="fade mt-7 max-w-[34rem] text-lg leading-relaxed text-body sm:text-xl"
           style={{ "--i": 13 } as CSSProperties}
         >
-          En 3e année de Bachelor Intelligence Artificielle à l’ETNA, en
-          alternance chez Polynom&nbsp;: pipelines et analyse de données
-          (Python, SQL, BigQuery, Talend), et aussi du développement web, front
-          et back. Le soir&nbsp;: des jeux web.
+          Profil data et web. En 3e année de Bachelor Intelligence Artificielle
+          à l’ETNA, en alternance chez Polynom&nbsp;: pipelines et analyse de
+          données (Python, SQL, BigQuery, Talend) et développement web, front et
+          back. Le soir&nbsp;: des jeux web.
         </p>
         <div
           className="fade mt-8 flex flex-wrap gap-3"
@@ -79,9 +79,9 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="flex flex-col justify-end gap-6 md:col-span-4">
+      <div className="flex flex-col gap-6 lg:col-span-4 lg:pt-14">
         <figure className="flex items-end gap-4">
-          <picture className="unveil block w-44 shrink-0 sm:w-52">
+          <picture className="unveil block w-44 shrink-0 sm:w-56">
             <source srcSet="/photo.webp" type="image/webp" />
             <img
               src="/photo.png"

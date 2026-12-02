@@ -40,14 +40,17 @@ Thème : classe `.dark` sur `<html>`, posée avant le premier rendu par le scrip
 
 ## Mise en page
 
-Conteneur `max-w-[1200px]`, marges 20 px (mobile) à 40 px. Une seule colonne de sections séparées par un filet `--fg` : Accueil, bandeau des technos, Projets (titre collant à gauche, liste numérotée à droite), Parcours (Expérience | Formation), Compétences (5 colonnes), Contact. Tout passe en une colonne sur mobile, liens et boutons ≥ 44 px de haut.
+Conteneur `max-w-[1200px]`, marges 20 px (mobile) à 40 px. Une seule colonne de sections séparées par un filet `--fg` : Accueil, Projets (titre collant à gauche ; à droite, les projets qui ont une capture d'écran — champ `image` dans `projects-data.ts` — en grand et numérotés, puis « Autres projets » en liste compacte), Parcours (Expérience | Formation), Compétences (4 colonnes par degré de pratique : en entreprise, dans les projets, en cours, outils), Contact. Tout passe en une colonne sur mobile, liens et boutons ≥ 44 px de haut.
+
+Captures de projets : `public/projects/*.webp`, 1120×700 (16:10), filet `--line` autour, coins 4 px, sans ombre.
+
+En-tête : collant ; sur mobile, le nom et les boutons sur une ligne, la navigation sur une seconde ligne toujours visible (jamais masquée au défilement).
 
 ## Mouvement
 
 Défini dans `src/index.css` et `src/lib/reveal.ts`. Courbe commune `cubic-bezier(0.2, 0.7, 0.2, 1)`.
 
 - **Accueil** : les mots du titre montent un par un (`.word`, délai `--i × 70 ms`), les blocs autour apparaissent en fondu (`.fade`), la photo se dévoile de bas en haut (`.unveil`).
-- **Bandeau** : défilement continu en 32 s, en pause au survol.
 - **Au scroll** : tout élément `[data-reveal]` monte et apparaît une fois visible ; `data-reveal="line"` trace un filet de gauche à droite ; `data-reveal="grow"` agrandit le titre de contact. Détection par IntersectionObserver : marche dans tous les navigateurs.
 - **Survol** : une ligne de projet se décale de 8 px, les flèches glissent en diagonale.
 
