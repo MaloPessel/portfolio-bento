@@ -32,7 +32,7 @@ Thème : classe `.dark` sur `<html>`, posée avant le premier rendu par le scrip
 |---|---|
 | Titre d'accueil | `clamp(3.2rem, 8.6vw, 8.4rem)` |
 | Titre de contact | `clamp(3.5rem, 11vw, 10rem)` |
-| Titre de section | `text-6xl` (60 px) |
+| Titre de section | `text-6xl` (60 px), 48 px sur mobile ; « Compétences » se réduit sous 350 px pour tenir à 320 px |
 | Nom de projet | 32 à 36 px, 600 |
 | Intro | `text-xl` (20 px) |
 | Texte courant | 16 à 17 px |
@@ -40,7 +40,14 @@ Thème : classe `.dark` sur `<html>`, posée avant le premier rendu par le scrip
 
 ## Mise en page
 
-Conteneur `max-w-[1200px]`, marges 20 px (mobile) à 40 px. Une seule colonne de sections séparées par un filet `--fg` : Accueil, Projets (titre collant à gauche ; à droite, les projets qui ont une capture d'écran — champ `image` dans `projects-data.ts` — en grand et numérotés, puis « Autres projets » en liste compacte), Parcours (Expérience | Formation), Compétences (4 colonnes par degré de pratique : en entreprise, dans les projets, en cours, outils), Contact. Tout passe en une colonne sur mobile, liens et boutons ≥ 44 px de haut.
+Conteneur `max-w-[1200px]`, marges 20 px (mobile) à 40 px. Une seule colonne de sections séparées par un filet `--fg` : Accueil, Projets, Parcours (Expérience | Formation), Compétences (4 colonnes par degré de pratique : en entreprise, dans les projets, en cours, outils), Contact. Tout passe en une colonne sur mobile, sauf les listes de compétences, sur deux colonnes sous 480 px. Liens et boutons ≥ 44 px de haut.
+
+Section Projets : titre collant à gauche ; à droite, quatre groupes dans cet ordre, chacun sous une étiquette mono :
+
+1. **En entreprise** : le travail chez Polynom (`companyWork` dans `projects-data.ts`), sans numéro ni capture, avec un lien vers le parcours. Seulement des faits déjà publics sur le site : ni chiffre, ni client, ni détail interne.
+2. **Projets personnels** : ceux qui ont une capture d'écran (champ `image`), en grand et numérotés.
+3. **Autres projets personnels** : liste compacte.
+4. **Projets d'école** : liste compacte des projets ETNA et universitaires (champ `school`), avec leur mention, jamais mêlés aux projets personnels.
 
 Captures de projets : `public/projects/*.webp`, 1120×700 (16:10), filet `--line` autour, coins 4 px, sans ombre.
 

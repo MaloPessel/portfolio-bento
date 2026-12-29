@@ -1,14 +1,19 @@
 import { ArrowUpRight } from "lucide-react"
 
-import { projects, type Project } from "@/lib/projects-data"
+import { companyWork, projects, type Project } from "@/lib/projects-data"
 
 const linkClass =
   "group inline-flex min-h-11 items-center gap-1 font-semibold underline decoration-[1.5px] underline-offset-[6px] transition-colors hover:text-accent hover:decoration-accent"
 const arrowClass =
   "size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
 
-const featured = projects.filter((project) => project.image)
-const others = projects.filter((project) => !project.image)
+const labelClass =
+  "mb-2 font-mono text-[13px] font-medium tracking-[0.08em] text-muted uppercase"
+
+const personal = projects.filter((project) => !project.school)
+const featured = personal.filter((project) => project.image)
+const others = personal.filter((project) => !project.image)
+const school = projects.filter((project) => project.school)
 
 function ProjectLinks({ project }: { project: Project }) {
   return (
@@ -44,6 +49,29 @@ function ProjectLinks({ project }: { project: Project }) {
   )
 }
 
+/** Travail chez Polynom : pas de capture ni de code public, renvoie au parcours. */
+function CompanyWork() {
+  return (
+    <article
+      data-reveal
+      className="flex flex-col gap-2.5 border-t border-line pt-7 pb-10 sm:pb-12"
+    >
+      <h4 className="text-[2rem] leading-tight font-semibold tracking-[-0.03em] sm:text-4xl">
+        {companyWork.name}
+      </h4>
+      <p className="max-w-[40rem] text-[17px] leading-relaxed text-body">
+        {companyWork.description}
+      </p>
+      <p className="font-mono text-[13px] text-muted">{companyWork.stack}</p>
+      <div className="text-[15px]">
+        <a href="#parcours" className={linkClass}>
+          Voir le parcours
+        </a>
+      </div>
+    </article>
+  )
+}
+
 /** Projet mis en avant : capture d'écran, nom en grand, description complète. */
 function FeaturedProject({
   project,
@@ -60,9 +88,9 @@ function FeaturedProject({
           {String(index + 1).padStart(2, "0")}
         </span>
         <div className="flex flex-col gap-2.5">
-          <h3 className="text-[2rem] leading-tight font-semibold tracking-[-0.03em] sm:text-4xl">
+          <h4 className="text-[2rem] leading-tight font-semibold tracking-[-0.03em] sm:text-4xl">
             {project.name}
-          </h3>
+          </h4>
           <p className="max-w-[40rem] text-[17px] leading-relaxed text-body">
             {project.description}
           </p>
@@ -129,17 +157,26 @@ export function Projects() {
         </div>
 
         <div className="min-w-0 flex-1">
+          <h3 className={labelClass}>En entreprise</h3>
+          <CompanyWork />
+
+          <h3 className={labelClass}>Projets personnels</h3>
           <ol>
             {featured.map((project, i) => (
               <FeaturedProject key={project.name} project={project} index={i} />
             ))}
           </ol>
 
-          <h3 className="mt-6 mb-2 font-mono text-[13px] font-medium tracking-[0.08em] text-muted uppercase">
-            Autres projets
-          </h3>
+          <h3 className={`mt-6 ${labelClass}`}>Autres projets personnels</h3>
           <ul>
             {others.map((project) => (
+              <OtherProject key={project.name} project={project} />
+            ))}
+          </ul>
+
+          <h3 className={`mt-10 ${labelClass}`}>Projets d’école</h3>
+          <ul>
+            {school.map((project) => (
               <OtherProject key={project.name} project={project} />
             ))}
           </ul>

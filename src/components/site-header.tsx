@@ -55,13 +55,13 @@ export function SiteHeader() {
               longue, la navigation doit rester à portée pendant le défilement. */}
           <nav
             aria-label="Navigation principale"
-            className="order-last -mx-2.5 flex w-[calc(100%+1.25rem)] justify-between text-[15px] font-medium sm:justify-start sm:gap-x-4 lg:order-none lg:mx-0 lg:w-auto lg:justify-start lg:gap-x-2"
+            className="order-last -mx-2.5 flex w-[calc(100%+1.25rem)] justify-between text-[15px] font-medium max-[360px]:-mx-1.5 max-[360px]:w-[calc(100%+0.75rem)] max-[360px]:text-sm sm:justify-start sm:gap-x-4 lg:order-none lg:mx-0 lg:w-auto lg:justify-start lg:gap-x-2"
           >
             {links.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="flex min-h-11 items-center px-2.5 whitespace-nowrap transition-colors hover:text-accent lg:px-3"
+                className="flex min-h-11 items-center px-2.5 whitespace-nowrap transition-colors hover:text-accent max-[360px]:px-1.5 lg:px-3"
               >
                 {link.label}
               </a>

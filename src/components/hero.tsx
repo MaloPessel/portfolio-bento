@@ -33,11 +33,8 @@ export function Hero() {
           className="fade mb-7 flex items-center gap-2 font-mono text-sm text-muted"
           style={{ "--i": 0 } as CSSProperties}
         >
-          <span
-            aria-hidden="true"
-            className="size-2 rounded-full bg-emerald-500"
-          />
-          Alternant chez Polynom · depuis sept. 2026
+          <span aria-hidden="true" className="size-2 rounded-full bg-accent" />
+          Alternant chez Polynom · 2026 – 2028
         </p>
         <h1 className="text-[clamp(2.9rem,7vw,6.6rem)] leading-[0.93] font-extrabold tracking-[-0.045em] text-balance">
           {title.map((word, i) => (
@@ -55,10 +52,9 @@ export function Hero() {
           className="fade mt-7 max-w-[34rem] text-lg leading-relaxed text-body sm:text-xl"
           style={{ "--i": 13 } as CSSProperties}
         >
-          Profil data et web. En 3e année de Bachelor Intelligence Artificielle
-          à l’ETNA, en alternance chez Polynom&nbsp;: pipelines et analyse de
-          données (Python, SQL, BigQuery, Talend) et développement web, front et
-          back. Le soir&nbsp;: des jeux web.
+          En 3e année de Bachelor IA à l’ETNA et en alternance chez
+          Polynom&nbsp;: pipelines et analyse de données (Python, SQL, BigQuery,
+          Talend), développement web front et back.
         </p>
         <div
           className="fade mt-8 flex flex-wrap gap-3"

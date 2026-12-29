@@ -6,10 +6,23 @@ export type Project = {
   href?: string
   /** URL du site déployé, quand il y en a un : affiché à côté du code source. */
   liveHref?: string
-  /** Mention affichée quand le code n'est pas public (ex. projet ETNA). */
+  /** Mention affichée à côté des liens : dépôt non public, projet ETNA ou universitaire. */
   note?: string
+  /** Projet réalisé dans le cadre des études : affiché sous « Projets d'école ». */
+  school?: boolean
   /** Capture d'écran (dans public/projects/, 1120×700). Présente = projet mis en avant, affiché en grand. */
   image?: string
+}
+
+/**
+ * Travail en entreprise, affiché en tête de la section Projets. Uniquement des
+ * faits déjà présents dans le parcours : ni chiffre, ni client, ni détail interne.
+ */
+export const companyWork = {
+  name: "Pipelines de données chez Polynom",
+  description:
+    "En stage : traitement de données dans des pipelines, amélioration de la qualité (typage, déduplication), investigation de jobs BigQuery, Python et Talend. En alternance : pipelines, analyse et qualité des données.",
+  stack: "Python · SQL · BigQuery · Talend",
 }
 
 export const projects: Project[] = [
@@ -63,6 +76,7 @@ export const projects: Project[] = [
     stack:
       "Docker Compose · Flask · Redis · Java · PostgreSQL · Node · Socket.io",
     note: "Projet ETNA · dépôt école",
+    school: true,
   },
   {
     name: "Trois frameworks front",
@@ -70,6 +84,7 @@ export const projects: Project[] = [
       "Un gestionnaire de tâches en Vue 3, un blog en React et un mini-CRM en Angular : composants, routing, formulaires validés et persistance locale.",
     stack: "Vue 3 · React · Angular · TypeScript · Vitest",
     note: "Projets ETNA · dépôts école",
+    school: true,
   },
   {
     name: "Deep Ocean",
@@ -77,5 +92,7 @@ export const projects: Project[] = [
       "Jeu de stratégie en temps réel en Java : architecture MVC, unités et ressources pilotées par des threads concurrents.",
     stack: "Java · Swing · Concurrence",
     href: "https://github.com/MaloPessel/deep-ocean",
+    note: "Projet universitaire · en groupe",
+    school: true,
   },
 ]
